@@ -1,0 +1,16 @@
+{
+  "structureRules": {
+    "maxReturns": 1,
+    "allowBreak": false,
+    "allowContinue": false,
+    "allowReturnInLoops": false,
+    "allowMultipleConditionsInFor": false
+  },
+  "allowedClasses": ["java.lang.String", "java.util.Scanner", "java.lang.System", "java.io.PrintStream"],
+  "allowedMethods": {
+    "java.lang.String": ["length", "charAt", "indexOf", "toLowerCase"],
+    "java.util.Scanner": ["nextInt", "nextDouble", "nextLine", "hasNext", "close"],
+    "java.lang.System": [],
+    "java.io.PrintStream": ["print", "println"]
+  }
+}
